@@ -1,6 +1,10 @@
 Changelog
 =========
 
+v0.6.1
+------
+* Updated for WoW Midnight 12.1.7.
+
 v0.6.0
 ------
 * Updated for Musician 1.9.18.0.
